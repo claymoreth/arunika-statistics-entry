@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARUNIKA — Statistik Indonesia</title>
+<meta name="description" content="Angka Indonesia, terbuka untuk semua. Statistik ekonomi, penduduk, dan ketenagakerjaan Indonesia dari sumber publik.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">☀</span>
+      <div>
+        <h1>ARUNIKA</h1>
+        <p class="tagline">Angka Indonesia, terbuka untuk semua</p>
+      </div>
+    </div>
+    <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Navigasi utama">
+      <a href="#/" data-route="/">Beranda</a>
+      <a href="#/economy" data-route="/economy">Ekonomi</a>
+      <a href="#/people" data-route="/people">Penduduk</a>
+      <a href="#/labour" data-route="/labour">Ketenagakerjaan</a>
+      <a href="#/archive" data-route="/archive">Arsip</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap" aria-live="polite">
+  <noscript><p>Situs ini membutuhkan JavaScript untuk menampilkan chart dan halaman.</p></noscript>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <h2>Sumber data</h2>
+    <ul class="sources">
+      <li>BPS — Badan Pusat Statistik (pengangguran, angkatan kerja, kemiskinan, pertumbuhan PDB)</li>
+      <li>IMF — World Economic Outlook (PDB nominal, PDB PPP, PDB per kapita nominal, pertumbuhan PDB)</li>
+      <li>World Bank — World Development Indicators (populasi, inflasi CPI, PDB per kapita PPP, harapan hidup)</li>
+      <li>UNDP — Human Development Report (Indeks Pembangunan Manusia)</li>
+    </ul>
+    <p class="disclaimer">Situs independen — bukan situs resmi BPS; angka dari sumber publik.</p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
